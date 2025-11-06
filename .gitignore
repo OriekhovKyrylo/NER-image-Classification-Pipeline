@@ -1,0 +1,12 @@
+.venv/
+.idea/
+**/.cache/huggingface/**
+**/huggingface/**
+**/datasets-cache/**
+Animal_NER_Classifier/data/raw/
+models/**
+!models/.gitkeep
+Animal_NER_Classifier/ner/outputs/**
+!Animal_NER_Classifier/ner/outputs/.gitkeep
+.env
+.env.*
